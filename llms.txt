@@ -25,6 +25,9 @@
 - [Top Rated HVAC Contractor Co Boulder](https://local-business-guides.github.io/rush-comfort-heating-and-cooling-boulder/top-rated-hvac-contractor-co-boulder/): Top Rated HVAC Contractor Co Boulder: get help planning heating and cooling service in Boulder. Call Rush Comfort Heating & Cooling to discuss your needs.
 - [Licensed HVAC Contractor Co Boulder](https://local-business-guides.github.io/rush-comfort-heating-and-cooling-boulder/licensed-hvac-contractor-co-boulder/): Licensed HVAC Contractor Co Boulder: plan heating or cooling service in Boulder with clear questions to ask. Call Rush Comfort Heating & Cooling today.
 
+## Newsroom
+- [Rush Comfort Shares Boulder HVAC Contractor Guide in Four Formats](https://local-business-guides.github.io/rush-comfort-heating-and-cooling-boulder/news/2026-11-08-rush-comfort-shares-boulder-hvac-contractor-guide/): Rush Comfort Heating & Cooling published a Boulder HVAC contractor guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-08)
+
 ## Pages
 - [HVAC Contractor in Boulder, Colorado](https://local-business-guides.github.io/rush-comfort-heating-and-cooling-boulder/): Get help with heating and cooling from Rush Comfort Heating & Cooling in Boulder, Colorado. Call +1719-326-7300.
 - [About Rush Comfort Heating & Cooling](https://local-business-guides.github.io/rush-comfort-heating-and-cooling-boulder/about/): About Rush Comfort Heating & Cooling, Boulder.
@@ -32,4 +35,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/rush-comfort-heating-and-cooling-boulder/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/rush-comfort-heating-and-cooling-boulder/news/rss.xml)
 - [Main resource site](https://rush-comfort-boulder.localbusinesses1.chatgpt.site)
